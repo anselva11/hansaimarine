@@ -1,0 +1,170 @@
+/* ==========================================================================
+   HANSAI MARINE ENGINEERING — CORPORATE STYLESHEET
+   Dominant Palette: Navy (#082B59), Deep Navy (#041C3B),
+   Corporate Blue (#145DA0), Light Blue (#EAF3FC), White (#FFFFFF), Light Gray (#F4F7FA)
+   ========================================================================== */
+
+:root {
+  --hansai-navy: #082b59;
+  --hansai-deep-navy: #041c3b;
+  --hansai-blue: #145da0;
+  --hansai-light-blue: #eaf3fc;
+  --hansai-white: #ffffff;
+  --hansai-light-gray: #f4f7fa;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #0f172a;
+  background-color: var(--hansai-white);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+}
+
+/* Sticky Navbar Scrolled State */
+.site-header {
+  transition: box-shadow 0.28s ease, background-color 0.28s ease, border-color 0.28s ease;
+}
+
+.site-header.is-scrolled {
+  box-shadow: 0 10px 30px -10px rgba(4, 28, 59, 0.14);
+  border-bottom-color: rgba(20, 93, 160, 0.14);
+}
+
+/* Nav link animated underline */
+.nav-link {
+  position: relative;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 100%;
+  height: 2px;
+  background-color: var(--hansai-blue);
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.nav-link:hover::after,
+.nav-link.is-active::after {
+  transform: scaleX(1);
+}
+
+/* Horizontal Infinite Partner Logo Carousel */
+.partner-marquee-viewport {
+  overflow: hidden;
+  position: relative;
+  mask-image: linear-gradient(to right, transparent 0%, black 5%, black 95%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, black 5%, black 95%, transparent 100%);
+}
+
+.partner-marquee-track {
+  display: flex;
+  gap: 1.5rem;
+  width: max-content;
+  animation: hansai-marquee 42s linear infinite;
+  will-change: transform;
+}
+
+.partner-marquee-viewport:hover .partner-marquee-track,
+.partner-marquee-viewport:focus-within .partner-marquee-track {
+  animation-play-state: paused;
+}
+
+@keyframes hansai-marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* Interactive Indonesia Map Markers */
+.map-marker-pulse {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: map-pulse 2.4s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+@keyframes map-pulse {
+  0% {
+    transform: scale(0.95);
+    opacity: 0.75;
+  }
+  70% {
+    transform: scale(2.15);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(2.15);
+    opacity: 0;
+  }
+}
+
+.map-marker-btn {
+  cursor: pointer;
+  transition: transform 0.25s ease;
+}
+
+.map-marker-btn:hover {
+  transform: scale(1.08);
+}
+
+/* Subtle Maritime Engineering Grid Backdrop */
+.bg-maritime-grid {
+  background-image:
+    linear-gradient(to right, rgba(20, 93, 160, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(20, 93, 160, 0.06) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.bg-navy-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Image Zoom Card Transition */
+.img-zoom-wrap img {
+  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.img-zoom-wrap:hover img {
+  transform: scale(1.06);
+}
+
+/* Lightbox Modal */
+.lightbox-backdrop {
+  backdrop-filter: blur(8px);
+}
+
+/* Page Transition Overlay */
+.page-transition-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--hansai-navy), var(--hansai-blue));
+  z-index: 100;
+  transform-origin: left center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .partner-marquee-track,
+  .map-marker-pulse {
+    animation: none !important;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}

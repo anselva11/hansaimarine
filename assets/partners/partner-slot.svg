@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 84" fill="none">
+  <rect x="2" y="2" width="236" height="80" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <g transform="translate(22, 20)">
+    <rect x="0" y="4" width="36" height="36" rx="6" fill="#EAF3FC" stroke="#145DA0" stroke-width="1.5"/>
+    <path d="M18 11V33M11 22H25M12 16C14 14 22 14 24 16M11 26C14 30 22 30 25 26" stroke="#082B59" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <text x="72" y="38" fill="#082B59" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" letter-spacing="0.06em">PARTNER LOGO</text>
+  <text x="72" y="56" fill="#145DA0" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="500">Official Principal Asset</text>
+</svg>

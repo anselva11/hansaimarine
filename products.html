@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Products — Marine Engines &amp; Genuine Components | HANSAI MARINE ENGINEERING</title>
+  <meta
+    name="description"
+    content="Explore Micro Class, Medium Class, and Large Class marine engine solutions and genuine marine engine components from HANSAI MARINE ENGINEERING."
+  />
+  <link rel="icon" type="image/png" href="assets/logos/hansai-logo-original.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            hansai: { navy: "#082B59", deep: "#041C3B", blue: "#145DA0", light: "#EAF3FC", gray: "#F4F7FA" }
+          },
+          fontFamily: {
+            sans: ["Inter", "system-ui", "sans-serif"],
+            display: ["Plus Jakarta Sans", "Inter", "system-ui", "sans-serif"]
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="css/style.css" />
+  <script defer src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <script type="module" src="js/main.js"></script>
+</head>
+<body data-page="products" class="bg-white text-slate-900 antialiased selection:bg-[#082B59] selection:text-white">
+  <header id="site-header"></header>
+
+  <main>
+    <!-- Page Banner -->
+    <section class="relative bg-[#041C3B] text-white py-20 lg:py-26 overflow-hidden">
+      <div class="absolute inset-0">
+        <img
+          src="assets/images/engine-large.jpg"
+          alt="Heavy Duty Marine Engine"
+          class="w-full h-full object-cover opacity-35"
+        />
+        <div class="absolute inset-0 bg-gradient-to-r from-[#041C3B]/95 via-[#082B59]/85 to-[#041C3B]/70"></div>
+      </div>
+      <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <p data-hero-animate class="text-xs font-bold uppercase tracking-[0.2em] text-[#EAF3FC] mb-4">Authorized Product Portfolio</p>
+        <h1 data-hero-animate class="font-display text-4xl sm:text-5xl font-extrabold tracking-tight max-w-3xl mb-5">
+          Marine Engine Solutions for Every Vessel.
+        </h1>
+        <p data-hero-animate class="text-lg text-[#EAF3FC]/90 max-w-2xl leading-relaxed">
+          Authorized marine engine distribution across Micro, Medium, and Large vessel classes, complemented by genuine OEM engine components.
+        </p>
+      </div>
+    </section>
+
+    <!-- Category Filter & Engine Showcase -->
+    <section class="py-16 lg:py-24 bg-[#F4F7FA]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Category Tabs -->
+        <div id="product-category-tabs" class="flex flex-wrap items-center gap-3 mb-10" data-reveal>
+          <button
+            type="button"
+            data-engine-filter="all"
+            class="px-5 py-2.5 rounded-lg border text-sm font-bold transition-colors bg-[#082B59] text-white border-[#082B59]"
+          >
+            All Engine Classes
+          </button>
+          <button
+            type="button"
+            data-engine-filter="micro"
+            class="px-5 py-2.5 rounded-lg border text-sm font-bold transition-colors bg-white text-[#082B59] border-slate-200 hover:border-[#145DA0]"
+          >
+            Micro Class Engine
+          </button>
+          <button
+            type="button"
+            data-engine-filter="medium"
+            class="px-5 py-2.5 rounded-lg border text-sm font-bold transition-colors bg-white text-[#082B59] border-slate-200 hover:border-[#145DA0]"
+          >
+            Medium Class Engine
+          </button>
+          <button
+            type="button"
+            data-engine-filter="large"
+            class="px-5 py-2.5 rounded-lg border text-sm font-bold transition-colors bg-white text-[#082B59] border-slate-200 hover:border-[#145DA0]"
+          >
+            Large Class Engine
+          </button>
+        </div>
+
+        <!-- Showcase Container populated by js/products.js -->
+        <div id="product-category-showcase" class="space-y-10"></div>
+      </div>
+    </section>
+
+    <!-- Genuine Engine Components & Spare Parts -->
+    <section id="components" class="py-20 lg:py-24 bg-white border-t border-slate-200/70">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center mb-14">
+          <div class="lg:col-span-6" data-reveal>
+            <div class="rounded-2xl overflow-hidden border border-slate-200 shadow-lg bg-[#F4F7FA]">
+              <img
+                src="assets/images/div-parts.jpg"
+                alt="Genuine Marine Engine Components and Spare Parts"
+                class="w-full h-[350px] object-cover"
+                loading="lazy"
+              />
+            </div>
+          </div>
+          <div class="lg:col-span-6 space-y-5" data-reveal data-reveal-delay="0.1">
+            <p class="text-xs font-bold uppercase tracking-[0.2em] text-[#145DA0]">Marine Engine Parts Division</p>
+            <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-[#082B59] tracking-tight">
+              Genuine Marine Engine Spare Parts &amp; Components.
+            </h2>
+            <p class="text-slate-600 text-base leading-relaxed">
+              Reliable propulsion depends on authentic replacement hardware. HANSAI MARINE ENGINEERING supplies genuine marine engine spare parts and overhaul components designed to maintain manufacturer tolerances and operational integrity.
+            </p>
+            <div class="pt-2">
+              <a
+                href="contact.html?category=Spare%20Parts"
+                class="inline-flex items-center gap-2 bg-[#082B59] hover:bg-[#145DA0] text-white text-sm font-bold px-6 py-3.5 rounded-lg transition-colors"
+              >
+                <span>Request Spare Parts Quotation</span>
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div data-reveal data-motion-card class="p-6 rounded-2xl bg-[#F4F7FA] border border-slate-200">
+            <div class="w-11 h-11 rounded-xl bg-white text-[#082B59] border border-slate-200 flex items-center justify-center mb-4">
+              <i data-lucide="cog" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-display text-base font-bold text-[#082B59] mb-2">Cylinder &amp; Combustion Parts</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">Pistons, liners, rings, cylinder heads, and valve assemblies for marine engines.</p>
+          </div>
+          <div data-reveal data-reveal-delay="0.06" data-motion-card class="p-6 rounded-2xl bg-[#F4F7FA] border border-slate-200">
+            <div class="w-11 h-11 rounded-xl bg-white text-[#082B59] border border-slate-200 flex items-center justify-center mb-4">
+              <i data-lucide="gauge" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-display text-base font-bold text-[#082B59] mb-2">Fuel &amp; Turbocharging</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">Genuine fuel injection pumps, injectors, filtration units, and turbocharger kits.</p>
+          </div>
+          <div data-reveal data-reveal-delay="0.12" data-motion-card class="p-6 rounded-2xl bg-[#F4F7FA] border border-slate-200">
+            <div class="w-11 h-11 rounded-xl bg-white text-[#082B59] border border-slate-200 flex items-center justify-center mb-4">
+              <i data-lucide="droplets" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-display text-base font-bold text-[#082B59] mb-2">Cooling &amp; Lubrication</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">Marine heat exchangers, raw-water pumps, oil coolers, and complete seal sets.</p>
+          </div>
+          <div data-reveal data-reveal-delay="0.18" data-motion-card class="p-6 rounded-2xl bg-[#F4F7FA] border border-slate-200">
+            <div class="w-11 h-11 rounded-xl bg-white text-[#082B59] border border-slate-200 flex items-center justify-center mb-4">
+              <i data-lucide="cpu" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-display text-base font-bold text-[#082B59] mb-2">Controls &amp; Electrical</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">Marine starters, alternators, sensors, gauges, and engine monitoring harnesses.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+</body>
+</html>

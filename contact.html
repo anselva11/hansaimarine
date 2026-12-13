@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact &amp; Request Quotation — HANSAI MARINE ENGINEERING</title>
+  <meta
+    name="description"
+    content="Contact HANSAI MARINE ENGINEERING in Jakarta, Marunda, Samarinda, Riau, and Batam. Request a quotation for marine engines, spare parts, technical support, or distribution partnerships."
+  />
+  <link rel="icon" type="image/png" href="assets/logos/hansai-logo-original.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            hansai: { navy: "#082B59", deep: "#041C3B", blue: "#145DA0", light: "#EAF3FC", gray: "#F4F7FA" }
+          },
+          fontFamily: {
+            sans: ["Inter", "system-ui", "sans-serif"],
+            display: ["Plus Jakarta Sans", "Inter", "system-ui", "sans-serif"]
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="css/style.css" />
+  <script defer src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <script type="module" src="js/main.js"></script>
+</head>
+<body data-page="contact" class="bg-white text-slate-900 antialiased selection:bg-[#082B59] selection:text-white">
+  <header id="site-header"></header>
+
+  <main>
+    <!-- Banner -->
+    <section class="relative bg-[#041C3B] text-white py-20 lg:py-24 overflow-hidden">
+      <div class="absolute inset-0 bg-navy-grid opacity-60"></div>
+      <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <p data-hero-animate class="text-xs font-bold uppercase tracking-[0.2em] text-[#EAF3FC] mb-4">Corporate Contact &amp; Quotation Desk</p>
+        <h1 data-hero-animate class="font-display text-4xl sm:text-5xl font-extrabold tracking-tight max-w-3xl mb-4">
+          Connect With HANSAI MARINE ENGINEERING.
+        </h1>
+        <p data-hero-animate class="text-lg text-[#EAF3FC]/90 max-w-2xl leading-relaxed">
+          Headquartered in Jakarta, Indonesia with operational locations across Marunda, Samarinda, Riau, and Batam.
+        </p>
+      </div>
+    </section>
+
+    <!-- Main Contact & Quotation Form Section -->
+    <section id="quotation" class="py-16 lg:py-24 bg-[#F4F7FA]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+
+          <!-- Left Column: Corporate Info & Direct Channels -->
+          <div id="direct-channels" class="lg:col-span-5 space-y-6" data-reveal>
+            <div class="bg-white border border-slate-200 rounded-2xl p-8 shadow-sm space-y-6">
+              <div>
+                <p class="text-xs font-bold uppercase tracking-[0.2em] text-[#145DA0] mb-2">Corporate Identity</p>
+                <h2 class="font-display text-2xl font-extrabold text-[#082B59]">HANSAI MARINE ENGINEERING</h2>
+              </div>
+
+              <div class="space-y-4 text-sm">
+                <div class="flex items-start gap-3.5 p-4 rounded-xl bg-[#EAF3FC]/70 border border-[#145DA0]/15">
+                  <i data-lucide="building-2" class="w-5 h-5 text-[#082B59] flex-shrink-0 mt-0.5"></i>
+                  <div>
+                    <p class="font-bold text-[#082B59]">Headquarters</p>
+                    <p class="text-slate-700">Jakarta, Indonesia.</p>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-3.5 p-4 rounded-xl bg-[#F4F7FA] border border-slate-200/80">
+                  <i data-lucide="map-pinned" class="w-5 h-5 text-[#145DA0] flex-shrink-0 mt-0.5"></i>
+                  <div>
+                    <p class="font-bold text-[#082B59]">Operational Locations</p>
+                    <p class="text-slate-700">Marunda, Samarinda, Riau, Batam.</p>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-3.5 p-4 rounded-xl bg-[#F4F7FA] border border-slate-200/80">
+                  <i data-lucide="mail" class="w-5 h-5 text-[#145DA0] flex-shrink-0 mt-0.5"></i>
+                  <div>
+                    <p class="font-bold text-[#082B59]">Official Email</p>
+                    <p id="config-email-display" class="text-slate-600 break-all">Configure official email in js/config.js</p>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-3.5 p-4 rounded-xl bg-[#F4F7FA] border border-slate-200/80">
+                  <i data-lucide="phone" class="w-5 h-5 text-[#145DA0] flex-shrink-0 mt-0.5"></i>
+                  <div>
+                    <p class="font-bold text-[#082B59]">Telephone &amp; WhatsApp</p>
+                    <p id="config-phone-display" class="text-slate-600">Configure official telephone in js/config.js</p>
+                    <p id="config-whatsapp-display" class="text-slate-500 text-xs mt-0.5">Configure official WhatsApp in js/config.js</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Direct Integration Buttons -->
+              <div class="pt-2 grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <a
+                  id="config-whatsapp-btn"
+                  href="#direct-channels"
+                  class="inline-flex items-center justify-center gap-2 bg-[#082B59] hover:bg-[#145DA0] text-white text-xs font-bold uppercase tracking-wider px-4 py-3.5 rounded-lg transition-colors"
+                >
+                  <i data-lucide="message-circle" class="w-4 h-4"></i>
+                  <span>WhatsApp Desk</span>
+                </a>
+                <a
+                  id="config-email-btn"
+                  href="#direct-channels"
+                  class="inline-flex items-center justify-center gap-2 bg-[#EAF3FC] hover:bg-[#145DA0] text-[#082B59] hover:text-white text-xs font-bold uppercase tracking-wider px-4 py-3.5 rounded-lg transition-colors"
+                >
+                  <i data-lucide="mail" class="w-4 h-4"></i>
+                  <span>Email Desk</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Google Maps Embed (Jakarta, Indonesia HQ) -->
+            <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm">
+              <div class="px-6 py-4 border-b border-slate-100 flex items-center justify-between">
+                <span class="text-xs font-bold uppercase tracking-wider text-[#082B59]">Google Maps — Jakarta, Indonesia</span>
+                <span class="text-[11px] font-medium text-[#145DA0]">HQ Location</span>
+              </div>
+              <div class="aspect-[16/10] bg-[#EAF3FC]">
+                <iframe
+                  title="HANSAI MARINE ENGINEERING — Jakarta, Indonesia"
+                  src="https://www.google.com/maps?q=Jakarta,Indonesia&output=embed"
+                  class="w-full h-full border-0"
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                ></iframe>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Quotation & Inquiry Form -->
+          <div class="lg:col-span-7 bg-white border border-slate-200 rounded-2xl p-8 lg:p-10 shadow-sm" data-reveal data-reveal-delay="0.08">
+            <div class="mb-8">
+              <p class="text-xs font-bold uppercase tracking-[0.2em] text-[#145DA0] mb-2">Business &amp; Technical Inquiry</p>
+              <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-[#082B59]">
+                Request a Quotation
+              </h2>
+              <p class="text-sm text-slate-600 mt-2">
+                Complete the form below to submit an inquiry for marine engines, genuine spare parts, technical support, or distribution partnerships.
+              </p>
+            </div>
+
+            <form id="hansai-contact-form" class="space-y-5">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="full-name" class="block text-xs font-bold uppercase tracking-wider text-[#082B59] mb-2">
+                    Full Name <span class="text-[#145DA0]">*</span>
+                  </label>
+                  <input
+                    id="full-name"
+                    name="fullName"
+                    type="text"
+                    required
+                    placeholder="Enter your full name"
+                    class="w-full px-4 py-3 rounded-lg border border-slate-300 text-sm text-slate-900 focus:outline-none focus:border-[#145DA0] focus:ring-2 focus:ring-[#145DA0]/20"
+                  />
+                </div>
+                <div>
+                  <label for="company-name" class="block text-xs font-bold uppercase tracking-wider text-[#082B59] mb-2">
+                    Company Name <span class="text-[#145DA0]">*</span>
+                  </label>
+                  <input
+                    id="company-name"
+                    name="companyName"
+                    type="text"
+                    required
+                    placeholder="Shipping / Shipyard / Organization"
+                    class="w-full px-4 py-3 rounded-lg border border-slate-300 text-sm text-slate-900 focus:outline-none focus:border-[#145DA0] focus:ring-2 focus:ring-[#145DA0]/20"
+                  />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="contact-email" class="block text-xs font-bold uppercase tracking-wider text-[#082B59] mb-2">
+                    Email <span class="text-[#145DA0]">*</span>
+                  </label>
+                  <input
+                    id="contact-email"
+                    name="email"
+                    type="email"
+                    required
+                    placeholder="name@company.com"
+                    class="w-full px-4 py-3 rounded-lg border border-slate-300 text-sm text-slate-900 focus:outline-none focus:border-[#145DA0] focus:ring-2 focus:ring-[#145DA0]/20"
+                  />
+                </div>
+                <div>
+                  <label for="contact-phone" class="block text-xs font-bold uppercase tracking-wider text-[#082B59] mb-2">
+                    Phone Number <span class="text-[#145DA0]">*</span>
+                  </label>
+                  <input
+                    id="contact-phone"
+                    name="phone"
+                    type="tel"
+                    required
+                    placeholder="+62 ..."
+                    class="w-full px-4 py-3 rounded-lg border border-slate-300 text-sm text-slate-900 focus:outline-none focus:border-[#145DA0] focus:ring-2 focus:ring-[#145DA0]/20"
+                  />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="inquiry-location" class="block text-xs font-bold uppercase tracking-wider text-[#082B59] mb-2">
+                    Location <span class="text-[#145DA0]">*</span>
+                  </label>
+                  <select
+                    id="inquiry-location"
+                    name="location"
+                    required
+                    class="w-full px-4 py-3 rounded-lg border border-slate-300 text-sm text-slate-900 bg-white focus:outline-none focus:border-[#145DA0] focus:ring-2 focus:ring-[#145DA0]/20"
+                  >
+                    <option value="Jakarta">Jakarta (Corporate Headquarters)</option>
+                    <option value="Marunda">Marunda (Operational Office)</option>
+                    <option value="Samarinda">Samarinda (Regional Operations)</option>
+                    <option value="Riau">Riau (Regional Operations)</option>
+                    <option value="Batam">Batam (Regional Operations)</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label for="inquiry-category" class="block text-xs font-bold uppercase tracking-wider text-[#082B59] mb-2">
+                    Inquiry Category <span class="text-[#145DA0]">*</span>
+                  </label>
+                  <select
+                    id="inquiry-category"
+                    name="category"
+                    required
+                    class="w-full px-4 py-3 rounded-lg border border-slate-300 text-sm text-slate-900 bg-white focus:outline-none focus:border-[#145DA0] focus:ring-2 focus:ring-[#145DA0]/20"
+                  >
+                    <option value="Micro Class Engine">Micro Class Engine</option>
+                    <option value="Medium Class Engine">Medium Class Engine</option>
+                    <option value="Large Class Engine">Large Class Engine</option>
+                    <option value="Spare Parts">Spare Parts</option>
+                    <option value="Technical Support">Technical Support</option>
+                    <option value="Business Partnership">Business Partnership</option>
+                    <option value="Distribution Partnership">Distribution Partnership</option>
+                    <option value="General Inquiry">General Inquiry</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label for="inquiry-message" class="block text-xs font-bold uppercase tracking-wider text-[#082B59] mb-2">
+                  Message <span class="text-[#145DA0]">*</span>
+                </label>
+                <textarea
+                  id="inquiry-message"
+                  name="message"
+                  rows="5"
+                  required
+                  placeholder="Describe your vessel application, engine class interest, spare parts requirement, or partnership inquiry..."
+                  class="w-full px-4 py-3 rounded-lg border border-slate-300 text-sm text-slate-900 focus:outline-none focus:border-[#145DA0] focus:ring-2 focus:ring-[#145DA0]/20"
+                ></textarea>
+              </div>
+
+              <div id="contact-form-status" class="hidden"></div>
+
+              <div class="pt-2 flex flex-wrap items-center justify-between gap-4">
+                <button
+                  type="submit"
+                  class="inline-flex items-center justify-center gap-2.5 bg-[#082B59] hover:bg-[#145DA0] text-white text-sm font-bold tracking-wider uppercase px-8 py-4 rounded-lg shadow-md transition-colors"
+                >
+                  <span>Request Quotation</span>
+                  <i data-lucide="send" class="w-4 h-4"></i>
+                </button>
+                <span class="text-xs text-slate-500">
+                  Endpoint &amp; direct channels configurable via <code class="bg-[#F4F7FA] px-1.5 py-0.5 rounded">js/config.js</code>
+                </span>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+</body>
+</html>

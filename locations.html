@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Operational Locations — Indonesia Network | HANSAI MARINE ENGINEERING</title>
+  <meta
+    name="description"
+    content="Explore HANSAI MARINE ENGINEERING's nationwide operational network across Jakarta (Corporate Headquarters), Marunda, Samarinda, Riau, and Batam."
+  />
+  <link rel="icon" type="image/png" href="assets/logos/hansai-logo-original.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            hansai: { navy: "#082B59", deep: "#041C3B", blue: "#145DA0", light: "#EAF3FC", gray: "#F4F7FA" }
+          },
+          fontFamily: {
+            sans: ["Inter", "system-ui", "sans-serif"],
+            display: ["Plus Jakarta Sans", "Inter", "system-ui", "sans-serif"]
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="css/style.css" />
+  <script defer src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <script type="module" src="js/main.js"></script>
+</head>
+<body data-page="locations" class="bg-white text-slate-900 antialiased selection:bg-[#082B59] selection:text-white">
+  <header id="site-header"></header>
+
+  <main>
+    <!-- Banner -->
+    <section class="relative bg-[#041C3B] text-white py-20 lg:py-26 overflow-hidden">
+      <div class="absolute inset-0">
+        <img src="assets/images/div-industrial.jpg" alt="Indonesian Maritime Port Operations" class="w-full h-full object-cover opacity-35" />
+        <div class="absolute inset-0 bg-gradient-to-r from-[#041C3B]/95 via-[#082B59]/85 to-[#041C3B]/70"></div>
+      </div>
+      <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <p data-hero-animate class="text-xs font-bold uppercase tracking-[0.2em] text-[#EAF3FC] mb-4">Operational Network</p>
+        <h1 data-hero-animate class="font-display text-4xl sm:text-5xl font-extrabold tracking-tight max-w-3xl mb-5">
+          Serving Indonesia's Maritime Industry.
+        </h1>
+        <p data-hero-animate class="text-lg text-[#EAF3FC]/90 max-w-2xl leading-relaxed">
+          Strategic headquarters in Jakarta supported by regional operational hubs in Marunda, Samarinda, Riau, and Batam.
+        </p>
+      </div>
+    </section>
+
+    <!-- Interactive Indonesia Map Section -->
+    <section class="py-16 lg:py-20 bg-[#F4F7FA] border-b border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div id="location-selector-cards" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 mb-8" data-reveal></div>
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <div class="lg:col-span-7 bg-white border border-slate-200 rounded-2xl p-4 sm:p-6 shadow-sm" data-reveal>
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-xs font-bold uppercase tracking-wider text-[#082B59]">Interactive Operational Map</span>
+              <span class="text-[11px] font-medium text-[#145DA0] bg-[#EAF3FC] px-2.5 py-1 rounded">Select any blue marker</span>
+            </div>
+            <div id="indonesia-network-map"></div>
+          </div>
+          <div id="active-location-panel" class="lg:col-span-5" data-reveal data-reveal-delay="0.08"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Detailed Directory of All 5 Operational Locations -->
+    <section class="py-20 lg:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mb-12" data-reveal>
+          <p class="text-xs font-bold uppercase tracking-[0.2em] text-[#145DA0] mb-3">Regional Hubs</p>
+          <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-[#082B59]">
+            Five Strategic Maritime Operations Centers.
+          </h2>
+        </div>
+
+        <div class="space-y-8">
+          <!-- Jakarta HQ -->
+          <article id="jakarta" data-reveal class="rounded-2xl border-2 border-[#082B59] bg-white overflow-hidden shadow-md grid grid-cols-1 lg:grid-cols-12 img-zoom-wrap">
+            <div class="lg:col-span-5 bg-[#082B59] min-h-[260px] overflow-hidden relative">
+              <img src="assets/images/company-hq.jpeg" alt="Jakarta Corporate Headquarters" class="w-full h-full object-cover" loading="lazy" />
+              <span class="absolute top-4 left-4 bg-[#082B59] text-white text-xs font-bold uppercase tracking-wider px-3 py-1.5 rounded">Corporate Headquarters</span>
+            </div>
+            <div class="lg:col-span-7 p-8 lg:p-10 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[#145DA0] mb-2">
+                  <i data-lucide="building-2" class="w-4 h-4"></i>
+                  <span>Java — National Coordination Center</span>
+                </div>
+                <h3 class="font-display text-2xl sm:text-3xl font-extrabold text-[#082B59] mb-3">JAKARTA — Corporate Headquarters</h3>
+                <p class="text-slate-600 leading-relaxed mb-5">
+                  Serves as the corporate headquarters of HANSAI MARINE ENGINEERING, overseeing national engine distribution, international manufacturer partnerships, commercial quotations, and enterprise client coordination across Indonesia.
+                </p>
+              </div>
+              <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+                <span class="text-xs font-semibold text-slate-500">Jakarta, Indonesia</span>
+                <a href="contact.html?location=Jakarta" class="inline-flex items-center gap-2 bg-[#082B59] hover:bg-[#145DA0] text-white text-xs font-bold uppercase tracking-wider px-5 py-2.5 rounded-lg transition-colors">
+                  <span>Contact Jakarta HQ</span>
+                  <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Regional Hubs Grid -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <article id="marunda" data-reveal class="rounded-2xl border border-slate-200 bg-white overflow-hidden shadow-sm flex flex-col justify-between img-zoom-wrap">
+              <div>
+                <div class="h-56 overflow-hidden relative bg-[#F4F7FA]">
+                  <img src="assets/images/div-industrial.jpg" alt="Marunda Operational Office" class="w-full h-full object-cover" loading="lazy" />
+                  <span class="absolute top-4 left-4 bg-white text-[#082B59] text-xs font-bold uppercase tracking-wider px-3 py-1 rounded shadow-sm">Operational Office</span>
+                </div>
+                <div class="p-7">
+                  <h3 class="font-display text-2xl font-extrabold text-[#082B59] mb-2">MARUNDA</h3>
+                  <p class="text-xs font-bold uppercase tracking-wider text-[#145DA0] mb-3">Operational Office — North Jakarta Maritime Corridor</p>
+                  <p class="text-sm text-slate-600 leading-relaxed">
+                    Port-side operational office supporting marine engine warehousing, heavy logistics staging, genuine spare parts dispatch, and field service mobilization.
+                  </p>
+                </div>
+              </div>
+              <div class="px-7 pb-7 pt-3 border-t border-slate-100 flex items-center justify-between">
+                <span class="text-xs text-slate-500">Marunda, Indonesia</span>
+                <a href="contact.html?location=Marunda" class="text-xs font-bold uppercase tracking-wider text-[#145DA0] hover:text-[#082B59]">Contact Marunda &rarr;</a>
+              </div>
+            </article>
+
+            <article id="samarinda" data-reveal data-reveal-delay="0.06" class="rounded-2xl border border-slate-200 bg-white overflow-hidden shadow-sm flex flex-col justify-between img-zoom-wrap">
+              <div>
+                <div class="h-56 overflow-hidden relative bg-[#F4F7FA]">
+                  <img src="assets/images/vessel-maritime.jpg" alt="Samarinda Regional Operations" class="w-full h-full object-cover" loading="lazy" />
+                  <span class="absolute top-4 left-4 bg-white text-[#082B59] text-xs font-bold uppercase tracking-wider px-3 py-1 rounded shadow-sm">Regional Operations</span>
+                </div>
+                <div class="p-7">
+                  <h3 class="font-display text-2xl font-extrabold text-[#082B59] mb-2">SAMARINDA</h3>
+                  <p class="text-xs font-bold uppercase tracking-wider text-[#145DA0] mb-3">Regional Operations — East Kalimantan</p>
+                  <p class="text-sm text-slate-600 leading-relaxed">
+                    Regional operational hub supporting tugboats, commercial river vessels, and industrial maritime fleets operating across Kalimantan's waterways.
+                  </p>
+                </div>
+              </div>
+              <div class="px-7 pb-7 pt-3 border-t border-slate-100 flex items-center justify-between">
+                <span class="text-xs text-slate-500">Samarinda, Indonesia</span>
+                <a href="contact.html?location=Samarinda" class="text-xs font-bold uppercase tracking-wider text-[#145DA0] hover:text-[#082B59]">Contact Samarinda &rarr;</a>
+              </div>
+            </article>
+
+            <article id="riau" data-reveal class="rounded-2xl border border-slate-200 bg-white overflow-hidden shadow-sm flex flex-col justify-between img-zoom-wrap">
+              <div>
+                <div class="h-56 overflow-hidden relative bg-[#F4F7FA]">
+                  <img src="assets/images/div-engineering.jpg" alt="Riau Regional Operations" class="w-full h-full object-cover" loading="lazy" />
+                  <span class="absolute top-4 left-4 bg-white text-[#082B59] text-xs font-bold uppercase tracking-wider px-3 py-1 rounded shadow-sm">Regional Operations</span>
+                </div>
+                <div class="p-7">
+                  <h3 class="font-display text-2xl font-extrabold text-[#082B59] mb-2">RIAU</h3>
+                  <p class="text-xs font-bold uppercase tracking-wider text-[#145DA0] mb-3">Regional Operations — Sumatra Maritime Corridor</p>
+                  <p class="text-sm text-slate-600 leading-relaxed">
+                    Regional operations serving coastal shipping, commercial workboats, and industrial marine engineering requirements across Riau and Sumatra waters.
+                  </p>
+                </div>
+              </div>
+              <div class="px-7 pb-7 pt-3 border-t border-slate-100 flex items-center justify-between">
+                <span class="text-xs text-slate-500">Riau, Indonesia</span>
+                <a href="contact.html?location=Riau" class="text-xs font-bold uppercase tracking-wider text-[#145DA0] hover:text-[#082B59]">Contact Riau &rarr;</a>
+              </div>
+            </article>
+
+            <article id="batam" data-reveal data-reveal-delay="0.06" class="rounded-2xl border border-slate-200 bg-white overflow-hidden shadow-sm flex flex-col justify-between img-zoom-wrap">
+              <div>
+                <div class="h-56 overflow-hidden relative bg-[#F4F7FA]">
+                  <img src="assets/images/hero-engine-room.jpg" alt="Batam Regional Operations" class="w-full h-full object-cover" loading="lazy" />
+                  <span class="absolute top-4 left-4 bg-white text-[#082B59] text-xs font-bold uppercase tracking-wider px-3 py-1 rounded shadow-sm">Regional Operations</span>
+                </div>
+                <div class="p-7">
+                  <h3 class="font-display text-2xl font-extrabold text-[#082B59] mb-2">BATAM</h3>
+                  <p class="text-xs font-bold uppercase tracking-wider text-[#145DA0] mb-3">Regional Operations — Riau Islands Shipyard Hub</p>
+                  <p class="text-sm text-slate-600 leading-relaxed">
+                    Positioned within Indonesia's major shipbuilding and offshore repair zone, supporting shipyard engine supply, technical support, and regional fleets.
+                  </p>
+                </div>
+              </div>
+              <div class="px-7 pb-7 pt-3 border-t border-slate-100 flex items-center justify-between">
+                <span class="text-xs text-slate-500">Batam, Indonesia</span>
+                <a href="contact.html?location=Batam" class="text-xs font-bold uppercase tracking-wider text-[#145DA0] hover:text-[#082B59]">Contact Batam &rarr;</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+</body>
+</html>

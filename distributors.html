@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Distributors &amp; Manufacturers — HANSAI MARINE ENGINEERING</title>
+  <meta
+    name="description"
+    content="Authorized distribution partners, principals, and leading marine engine manufacturers working with HANSAI MARINE ENGINEERING."
+  />
+  <link rel="icon" type="image/png" href="assets/logos/hansai-logo-original.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            hansai: { navy: "#082B59", deep: "#041C3B", blue: "#145DA0", light: "#EAF3FC", gray: "#F4F7FA" }
+          },
+          fontFamily: {
+            sans: ["Inter", "system-ui", "sans-serif"],
+            display: ["Plus Jakarta Sans", "Inter", "system-ui", "sans-serif"]
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="css/style.css" />
+  <script defer src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <script type="module" src="js/main.js"></script>
+</head>
+<body data-page="distributors" class="bg-white text-slate-900 antialiased selection:bg-[#082B59] selection:text-white">
+  <header id="site-header"></header>
+
+  <main>
+    <!-- Banner -->
+    <section class="relative bg-[#041C3B] text-white py-20 lg:py-26 overflow-hidden">
+      <div class="absolute inset-0 bg-navy-grid opacity-60"></div>
+      <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <p data-hero-animate class="text-xs font-bold uppercase tracking-[0.2em] text-[#EAF3FC] mb-4">Authorized Partnerships</p>
+        <h1 data-hero-animate class="font-display text-4xl sm:text-5xl font-extrabold tracking-tight max-w-4xl mb-5">
+          OUR AUTHORIZED DISTRIBUTION PARTNERS
+        </h1>
+        <p data-hero-animate class="text-lg text-[#EAF3FC]/90 max-w-2xl leading-relaxed">
+          Building Strong Partnerships with Leading Marine Engine Manufacturers.
+        </p>
+      </div>
+    </section>
+
+    <!-- Infinite Carousel Showcase -->
+    <section class="py-16 bg-[#EAF3FC]/65 border-b border-[#145DA0]/15">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-8">
+          <div>
+            <h2 class="font-display text-xl sm:text-2xl font-extrabold text-[#082B59]">
+              Principal &amp; Manufacturer Showcase
+            </h2>
+            <p class="text-sm text-slate-600">Hover any partner card to pause scrolling and inspect details.</p>
+          </div>
+          <a
+            href="contact.html?category=Distribution%20Partnership"
+            class="inline-flex items-center gap-2 bg-[#082B59] hover:bg-[#145DA0] text-white text-xs font-bold uppercase tracking-wider px-5 py-3 rounded-lg transition-colors"
+          >
+            <span>Become a Distribution Partner</span>
+            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </a>
+        </div>
+
+        <div class="partner-marquee-viewport py-2">
+          <div id="partner-carousel-track" class="partner-marquee-track"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Filterable Partner Directory -->
+    <section class="py-20 bg-[#F4F7FA]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6 mb-10" data-reveal>
+          <div>
+            <p class="text-xs font-bold uppercase tracking-[0.2em] text-[#145DA0] mb-2">Partner Directory</p>
+            <h2 class="font-display text-3xl font-extrabold text-[#082B59]">
+              Manufacturers, Principals &amp; Distributors
+            </h2>
+          </div>
+
+          <div class="flex flex-wrap gap-2.5">
+            <button
+              type="button"
+              data-partner-filter="All"
+              class="px-4 py-2 rounded-lg border text-xs font-bold uppercase tracking-wider transition-colors bg-[#082B59] text-white border-[#082B59]"
+            >
+              All Partners
+            </button>
+            <button
+              type="button"
+              data-partner-filter="Marine Engine Manufacturer"
+              class="px-4 py-2 rounded-lg border text-xs font-bold uppercase tracking-wider transition-colors bg-white text-[#082B59] border-slate-200 hover:border-[#145DA0]"
+            >
+              Manufacturers
+            </button>
+            <button
+              type="button"
+              data-partner-filter="Authorized Distributor"
+              class="px-4 py-2 rounded-lg border text-xs font-bold uppercase tracking-wider transition-colors bg-white text-[#082B59] border-slate-200 hover:border-[#145DA0]"
+            >
+              Authorized Distributors
+            </button>
+            <button
+              type="button"
+              data-partner-filter="Genuine Parts Principal"
+              class="px-4 py-2 rounded-lg border text-xs font-bold uppercase tracking-wider transition-colors bg-white text-[#082B59] border-slate-200 hover:border-[#145DA0]"
+            >
+              Parts Principals
+            </button>
+          </div>
+        </div>
+
+        <!-- Directory Grid populated from js/partners.js -->
+        <div id="partner-directory-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+
+        <!-- Partner Network & Registry Strip -->
+        <div class="mt-14 bg-white border border-[#145DA0]/25 rounded-2xl p-7 sm:p-8 shadow-sm" data-reveal>
+          <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+            <div class="space-y-2 max-w-3xl">
+              <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#145DA0]">
+                <i data-lucide="handshake" class="w-4 h-4"></i>
+                <span>Distribution &amp; Principal Relations</span>
+              </div>
+              <h3 class="font-display text-xl font-bold text-[#082B59]">
+                Partnering with Global Marine Engine Manufacturers
+              </h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                HANSAI MARINE ENGINEERING collaborates with leading international marine engine manufacturers and principals to deliver authorized distribution, genuine spare parts, and engineering support across Indonesia.
+              </p>
+            </div>
+            <a
+              href="contact.html?category=Business%20Partnership"
+              class="inline-flex items-center justify-center gap-2 bg-[#082B59] hover:bg-[#145DA0] text-white text-sm font-bold px-6 py-3.5 rounded-lg transition-colors whitespace-nowrap"
+            >
+              <span>Submit Partnership Inquiry</span>
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+</body>
+</html>
