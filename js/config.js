@@ -34,7 +34,7 @@ export const HANSAI_CONFIG = {
         "National Distribution & Fleet Quotation Desk",
         "Technical Engineering Coordination"
       ],
-      image: "assets/images/company-hq.jpeg",
+      image: "assets/kantor.jpeg",
       isHQ: true,
       mapCoords: { x: 256, y: 274 }
     },
@@ -50,7 +50,7 @@ export const HANSAI_CONFIG = {
         "Genuine Spare Parts Fulfillment",
         "Port-Side Technical Mobilization"
       ],
-      image: "assets/images/div-industrial.jpg",
+      image: "assets/marunda.jpeg",
       isHQ: false,
       mapCoords: { x: 266, y: 270 }
     },
@@ -66,7 +66,7 @@ export const HANSAI_CONFIG = {
         "Regional Spare Parts Availability",
         "Field Inspection & Maintenance"
       ],
-      image: "assets/images/vessel-maritime.jpg",
+      image: "assets/Samarinda.jpeg",
       isHQ: false,
       mapCoords: { x: 424, y: 176 }
     },
@@ -82,7 +82,7 @@ export const HANSAI_CONFIG = {
         "Engine Consultation & Parts Supply",
         "On-Site Engineering Assistance"
       ],
-      image: "assets/images/div-engineering.jpg",
+      image: "assets/Riau.jpeg",
       isHQ: false,
       mapCoords: { x: 146, y: 146 }
     },
@@ -98,7 +98,7 @@ export const HANSAI_CONFIG = {
         "Heavy Marine Technical Support",
         "Regional After-Sales Coordination"
       ],
-      image: "assets/images/hero-engine-room.jpg",
+      image: "assets/Batam.jpeg",
       isHQ: false,
       mapCoords: { x: 184, y: 138 }
     }
